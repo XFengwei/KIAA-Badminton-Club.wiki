@@ -1,4 +1,4 @@
-Welcome to the KIAA-Badminton-Club Weekly Registering Page!
+Welcome to the **<Oct. 5>** KIAA-Badminton-Club Weekly Registering Page!
 
 Please Enter your name below to register for the badminton activities.
 
