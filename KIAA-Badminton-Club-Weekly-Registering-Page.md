@@ -4,4 +4,4 @@ Please Enter your name below to register for the badminton activities.
 
 Names (full name please): 
 
-Hulin Li, Weijia Sun, Mingyang Zhuang, Mingcheng Zhu, Xishui Tian, Zhiwei Pan, Cheqiu Lyu, Wenxiu Li
+Hulin Li, Weijia Sun, Mingyang Zhuang, Mingcheng Zhu, Xishui Tian, Zhiwei Pan, Cheqiu Lyu, Wenxiu Li, Chang Liu
