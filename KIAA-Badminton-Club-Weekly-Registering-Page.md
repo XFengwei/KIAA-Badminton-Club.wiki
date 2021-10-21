@@ -4,4 +4,4 @@ Please Enter your name below to register for the badminton activities.
 
 Names (full name please): 
 
-Fengwei Xu, Weijia Sun, Mingyang Zhuang, 
+Fengwei Xu, Weijia Sun, Mingyang Zhuang, Yangfan Shi
