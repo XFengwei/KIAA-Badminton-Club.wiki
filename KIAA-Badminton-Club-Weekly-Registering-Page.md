@@ -1,7 +1,7 @@
-Welcome to the <**Oct. 19**> KIAA-Badminton-Club Weekly Registering Page!
+Welcome to the <**Oct. 26**> KIAA-Badminton-Club Weekly Registering Page!
 
 Please Enter your name below to register for the badminton activities.
 
 Names (full name please): 
 
-Fengwei Xu, 
+Fengwei Xu, Weijia Sun
